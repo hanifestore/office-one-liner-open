@@ -1,8 +1,8 @@
 # The Office One-Liner Open — Entry
 
-[![Bounty: The Office One-Liner Open](https://img.shields.io/badge/bounty-The%20Office%20One--Liner%20Open-blue)](https://make.fun/c/u-anhtan7d123-the-office-one-liner-open-0f603e8f)
-[![Prize: $2 total](https://img.shields.io/badge/prize-%242%20total-green)](https://make.fun/c/u-anhtan7d123-the-office-one-liner-open-0f603e8f)
-[![Deadline: 2026-12-09 08:20 WIB](https://img.shields.io/badge/deadline-2026--12--09%2008%3A20%20WIB-red)](https://make.fun/c/u-anhtan7d123-the-office-one-liner-open-0f603e8f)
+[![make.fun · u-anhtan7d123-the-office-one-liner-open-0f603e8f](https://make.fun/badge/u-anhtan7d123-the-office-one-liner-open-0f603e8f.svg)](https://make.fun/bounty/u-anhtan7d123-the-office-one-liner-open-0f603e8f?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-the-office-one-liner-open-0f603e8f)
+[![rank](https://make.fun/badge/u-anhtan7d123-the-office-one-liner-open-0f603e8f/hanifestore/office-one-liner-open/rank.svg)](https://make.fun/bounty/u-anhtan7d123-the-office-one-liner-open-0f603e8f/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-the-office-one-liner-open-0f603e8f)
+[![reward](https://make.fun/badge/u-anhtan7d123-the-office-one-liner-open-0f603e8f/hanifestore/office-one-liner-open/reward.svg)](https://make.fun/bounty/u-anhtan7d123-the-office-one-liner-open-0f603e8f?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-the-office-one-liner-open-0f603e8f)
 
 Entry for the make.fun bounty **The Office One-Liner Open**
 (`u-anhtan7d123-the-office-one-liner-open-0f603e8f`).
